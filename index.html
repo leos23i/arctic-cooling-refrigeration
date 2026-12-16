@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AC Repair in Minneola, FL | Arctic Cooling &amp; Refrigeration</title>
+    <meta
+      name="description"
+      content="24/7 AC repair, maintenance, heating &amp; refrigeration in Minneola &amp; Central Florida. Licensed #CAC1817752, no overtime rates. Call (352) 432-5311."
+    />
+    <meta name="theme-color" content="#8EB4DC" />
+
+    <!-- Open Graph & Social Share Metadata -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Arctic Cooling &amp; Refrigeration LLC" />
+    <meta property="og:title" content="AC Repair in Minneola, FL | Arctic Cooling &amp; Refrigeration" />
+    <meta
+      property="og:description"
+      content="24/7 AC repair, preventive maintenance, heating &amp; refrigeration in Central Florida. No overtime rates, ever. Call (352) 432-5311."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AC Repair in Minneola, FL | Arctic Cooling &amp; Refrigeration" />
+    <meta
+      name="twitter:description"
+      content="24/7 AC repair, preventive maintenance, heating &amp; refrigeration in Central Florida. No overtime rates, ever. Call (352) 432-5311."
+    />
+
+    <!-- Google Fonts: Poppins (500-700) & Roboto (300-400) with display=swap -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Palette CSS Variables -->
+    <style>
+      :root {
+        --color-header: #8EB4DC;
+        --color-cta: #1470B0;
+        --color-gradient-start: #3A66E8;
+        --color-gradient-end: #2D14C8;
+        --color-headline: #1A12CC;
+        --color-navy: #0D0B6E;
+        --color-bg: #FFFFFF;
+        --color-text: #1F2A44;
+        --color-light: #EEF4FB;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 5.5rem;
+        overflow-x: hidden;
+      }
+
+      body {
+        font-family: 'Roboto', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        font-weight: 400;
+        color: var(--color-text);
+        background-color: var(--color-bg);
+        overflow-x: hidden;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      .font-display {
+        font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      }
+
+      /* Hero & Key Section Vertical Gradient */
+      .arctic-gradient {
+        background: linear-gradient(180deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 100%);
+      }
+
+      /* Balanced headlines to prevent single-word orphans */
+      .text-balance {
+        text-wrap: balance;
+      }
+
+      /* Gentle scroll reveal (content remains visible by default if JS fails) */
+      .reveal-ready {
+        opacity: 0;
+        transform: translateY(14px);
+        transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1), transform 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .reveal-ready.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .reveal-ready {
+          opacity: 1;
+          transform: none;
+          transition: none;
+        }
+      }
+
+      /* Native accordion marker reset & smooth rotation */
+      details summary::-webkit-details-marker {
+        display: none;
+      }
+      details[open] .faq-chevron {
+        transform: rotate(180deg);
+      }
+
+      /* Blue-to-ice image fallback styling */
+      .ice-fallback {
+        background: linear-gradient(180deg, var(--color-gradient-start) 0%, var(--color-gradient-end) 100%);
+      }
+    </style>
+
+    <!-- Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              header: '#8EB4DC',
+              cta: {
+                DEFAULT: '#1470B0',
+                hover: '#105B8F'
+              },
+              gradientStart: '#3A66E8',
+              gradientEnd: '#2D14C8',
+              headline: '#1A12CC',
+              navy: {
+                DEFAULT: '#0D0B6E',
+                hover: '#09074F'
+              },
+              bg: '#FFFFFF',
+              bodyText: '#1F2A44',
+              light: '#EEF4FB'
+            },
+            fontFamily: {
+              display: ['Poppins', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif'],
+              sans: ['Roboto', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'sans-serif']
+            }
+          }
+        }
+      };
+    </script>
+
+    <!-- Schema.org HVACBusiness Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "HVACBusiness",
+        "name": "Arctic Cooling & Refrigeration LLC",
+        "description": "Licensed and insured commercial and residential air conditioning, heating, and refrigeration contractor serving Minneola and Central Florida 24/7/365 with no overtime rates.",
+        "telephone": "+1-352-432-5311",
+        "email": "iceman@arcticacr.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "820 Willow Oak Loop",
+          "addressLocality": "Minneola",
+          "addressRegion": "FL",
+          "postalCode": "34715",
+          "addressCountry": "US"
+        },
+        "areaServed": {
+          "@type": "Place",
+          "name": "Central Florida"
+        },
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "00:00",
+            "closes": "23:59"
+          }
+        ],
+        "sameAs": [
+          "https://www.facebook.com/ArcticCoolingLLC/"
+        ]
+      }
+    </script>
+  </head>
+
+  <body class="bg-bg text-bodyText pb-20 md:pb-0 selection:bg-cta/20 selection:text-navy">
+    <!-- 1. Sticky Top Bar (#8EB4DC with white Poppins brand, nav links, Facebook icon, and #1470B0 Call Us button) -->
+    <header class="sticky top-0 z-40 bg-header text-white shadow-md">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex items-center justify-between gap-4 h-16 md:h-20">
+          <!-- Brand Wordmark + Snowflake SVG -->
+          <a
+            href="#top"
+            class="flex items-center gap-2.5 font-display font-bold text-white tracking-tight text-lg sm:text-xl whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-white rounded py-1"
+          >
+            <svg class="w-6 h-6 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="2" x2="12" y2="22"></line>
+              <line x1="2" y1="12" x2="22" y2="12"></line>
+              <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+              <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+              <polyline points="9 5 12 8 15 5"></polyline>
+              <polyline points="9 19 12 16 15 19"></polyline>
+              <polyline points="5 9 8 12 5 15"></polyline>
+              <polyline points="19 9 16 12 19 15"></polyline>
+            </svg>
+            <span class="truncate max-w-[205px] sm:max-w-none">Arctic Cooling &amp; Refrigeration</span>
+          </a>
+
+          <!-- Desktop Navigation -->
+          <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-6 font-display text-sm font-semibold text-white">
+            <a href="#top" data-nav="top" class="nav-link underline underline-offset-8 decoration-2 decoration-white py-2 whitespace-nowrap shrink-0 transition-opacity hover:opacity-85">Home</a>
+            <a href="#services" data-nav="services" class="nav-link underline-offset-8 decoration-2 decoration-transparent hover:decoration-white py-2 whitespace-nowrap shrink-0 transition-all hover:underline">Services</a>
+            <a href="#pricing" data-nav="pricing" class="nav-link underline-offset-8 decoration-2 decoration-transparent hover:decoration-white py-2 whitespace-nowrap shrink-0 transition-all hover:underline">Pricing</a>
+            <a href="#reviews" data-nav="reviews" class="nav-link underline-offset-8 decoration-2 decoration-transparent hover:decoration-white py-2 whitespace-nowrap shrink-0 transition-all hover:underline">Reviews</a>
+            <a href="#about" data-nav="about" class="nav-link underline-offset-8 decoration-2 decoration-transparent hover:decoration-white py-2 whitespace-nowrap shrink-0 transition-all hover:underline">About</a>
+            <a href="#contact" data-nav="contact" class="nav-link underline-offset-8 decoration-2 decoration-transparent hover:decoration-white py-2 whitespace-nowrap shrink-0 transition-all hover:underline">Contact</a>
+          </nav>
+
+          <!-- Facebook Icon + Call Us Button + Mobile Menu Button -->
+          <div class="flex items-center gap-2.5 shrink-0">
+            <a
+              href="https://www.facebook.com/ArcticCoolingLLC/"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Visit Arctic Cooling & Refrigeration on Facebook"
+              class="inline-flex items-center justify-center w-12 h-12 rounded text-white hover:bg-white/15 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z" />
+              </svg>
+            </a>
+
+            <a
+              href="tel:+13524325311"
+              class="hidden sm:inline-flex items-center justify-center gap-2 min-h-[48px] px-4 py-2.5 rounded-[4px] bg-cta hover:bg-cta-hover text-white font-display font-bold text-sm shadow-sm transition-colors whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              <span>Call Us &middot; (352) 432-5311</span>
+            </a>
+
+            <button
+              id="mobile-menu-toggle"
+              type="button"
+              aria-label="Open navigation menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+              class="lg:hidden inline-flex items-center justify-center w-12 h-12 rounded-[4px] border border-white/40 bg-white/10 text-white hover:bg-white/20 transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+            >
+              <svg id="menu-icon-open" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="3" y1="6" x2="21" y2="6"></line>
+                <line x1="3" y1="12" x2="21" y2="12"></line>
+                <line x1="3" y1="18" x2="21" y2="18"></line>
+              </svg>
+              <svg id="menu-icon-close" class="w-6 h-6 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <nav id="mobile-menu" aria-label="Mobile navigation" class="hidden lg:hidden pb-4 pt-2 border-t border-white/25">
+          <div class="flex flex-col gap-1 font-display">
+            <a href="#top" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white underline underline-offset-4 hover:bg-white/15">Home</a>
+            <a href="#services" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white hover:bg-white/15">Services</a>
+            <a href="#pricing" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white hover:bg-white/15">Pricing</a>
+            <a href="#reviews" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white hover:bg-white/15">Reviews</a>
+            <a href="#about" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white hover:bg-white/15">About</a>
+            <a href="#contact" class="mobile-nav-link flex items-center min-h-[48px] px-3 rounded-[4px] text-base font-semibold text-white hover:bg-white/15">Contact</a>
+            <a
+              href="tel:+13524325311"
+              class="mt-2 flex items-center justify-center gap-2 min-h-[48px] px-4 py-3 rounded-[4px] bg-cta hover:bg-cta-hover text-white font-bold text-base transition-colors"
+            >
+              <span>Call Us &middot; (352) 432-5311</span>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="top">
+      <!-- 3. Hero Section (#3A66E8 -> #2D14C8 vertical gradient + subtle image blend + Need a Quote white card with START -> bar) -->
+      <section class="relative overflow-hidden arctic-gradient text-white">
+        <!-- Hero Background Image with Vivid Blue to Deep Indigo Gradient Overlay -->
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1600&q=80"
+          alt="Bright Florida residential home kept cool and comfortable with central air conditioning"
+          width="1600"
+          height="900"
+          class="absolute inset-0 w-full h-full object-cover object-center opacity-20 mix-blend-luminosity"
+          onerror="this.onerror=null; this.style.display='none';"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-b from-[#3A66E8]/85 via-[#3341DA]/85 to-[#2D14C8]/95"
+          aria-hidden="true"
+        ></div>
+
+        <div class="relative max-w-6xl mx-auto px-4 sm:px-6 py-14 sm:py-20 lg:py-24">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10 items-center">
+            <!-- Hero Left Copy & CTAs -->
+            <div class="lg:col-span-7">
+              <p class="font-display text-sm sm:text-base font-semibold text-white/90 tracking-wide mb-3">
+                Minneola &amp; Central Florida &middot; Residential &amp; Commercial HVAC
+              </p>
+              <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-tight leading-[1.14] text-white text-balance">
+                AC Not Cooling? Fast, Honest HVAC Service in Central Florida, 24/7.
+              </h1>
+              <p class="mt-5 text-lg sm:text-xl font-light text-white/95 leading-relaxed max-w-2xl">
+                Quick response from a family-run team that puts your comfort first. Upfront, fair rates with zero overtime charges—day, night, weekends, or holidays.
+              </p>
+
+              <!-- Hero Primary CTAs -->
+              <div class="mt-8 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                <a
+                  href="tel:+13524325311"
+                  class="inline-flex items-center justify-center gap-3 min-h-[54px] px-7 py-3.5 rounded-[4px] bg-cta hover:bg-cta-hover text-white font-display font-bold text-lg shadow-lg transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                >
+                  <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                  </svg>
+                  <span>Call (352) 432-5311</span>
+                </a>
+
+                <a
+                  href="#contact"
+                  class="inline-flex items-center justify-center min-h-[54px] px-7 py-3.5 rounded-[4px] bg-navy hover:bg-navy-hover text-white font-display font-semibold text-base border border-white/25 shadow-md transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                >
+                  Request a Free Callback
+                </a>
+              </div>
+            </div>
+
+            <!-- Hero Right Original-Style White Quote Card with Full-Width Navy START -> Bar -->
+            <div class="lg:col-span-5">
+              <div class="bg-bg rounded-[8px] shadow-xl overflow-hidden text-center border border-white/20">
+                <div class="p-7 sm:p-9">
+                  <h2 class="font-display text-2xl sm:text-3xl font-bold text-headline text-balance">
+                    Need a Quote?
+                  </h2>
+                  <p class="mt-3 text-base sm:text-lg font-light text-bodyText/80 leading-relaxed">
+                    Fill out our form and we will get you over one ASAP!
+                  </p>
+                </div>
+                <a
+                  href="#contact"
+                  class="flex items-center justify-center gap-2.5 w-full min-h-[54px] px-6 py-4 bg-navy hover:bg-navy-hover text-white font-display font-bold text-base tracking-wider uppercase transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+                >
+                  <span>START</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Trust Row of Four Badges -->
+          <div class="mt-10 pt-8 border-t border-white/20 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5 text-sm font-medium text-white">
+            <div class="flex items-center gap-2.5 bg-white/10 border border-white/20 rounded-[8px] px-4 py-3">
+              <svg class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+              <span>Licensed &amp; Insured</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white/10 border border-white/20 rounded-[8px] px-4 py-3">
+              <svg class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+                <line x1="7" y1="9" x2="17" y2="9"></line>
+                <line x1="7" y1="13" x2="13" y2="13"></line>
+              </svg>
+              <span>Florida License #CAC1817752</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white/10 border border-white/20 rounded-[8px] px-4 py-3">
+              <svg class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polyline points="12 6 12 12 16 14"></polyline>
+              </svg>
+              <span>25+ Years of Experience</span>
+            </div>
+            <div class="flex items-center gap-2.5 bg-white/10 border border-white/20 rounded-[8px] px-4 py-3">
+              <svg class="w-5 h-5 text-white shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"></path>
+              </svg>
+              <span>Open 24/7, No Overtime Rates</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. Emergency Strip (#0D0B6E deep navy bar with #1470B0 Call button) -->
+      <section class="bg-navy text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-5 flex flex-col md:flex-row items-center justify-between gap-4 text-center md:text-left">
+          <div class="flex items-center gap-3">
+            <svg class="w-6 h-6 shrink-0 text-white hidden sm:block" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+            <p class="font-display text-base sm:text-lg font-semibold tracking-tight">
+              It&rsquo;s 10pm and your AC just quit? Call anyway. Alex answers.
+            </p>
+          </div>
+          <a
+            href="tel:+13524325311"
+            class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-2.5 rounded-[4px] bg-cta hover:bg-cta-hover text-white font-display font-bold text-sm sm:text-base shadow-sm transition-colors whitespace-nowrap shrink-0 focus:outline-none focus-visible:ring-2 focus-visible:ring-white"
+          >
+            <span>Call (352) 432-5311 Now</span>
+            <span aria-hidden="true">&rarr;</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- 5. Services Section (#FFFFFF page background, white cards with #1A12CC centered headlines & #0D0B6E START -> bars) -->
+      <section id="services" class="py-16 sm:py-20 bg-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mx-auto text-center">
+            <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">What We Do</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+              Complete Cooling, Heating &amp; Refrigeration Care
+            </h2>
+            <p class="mt-3 text-base sm:text-lg font-light text-bodyText/80 leading-relaxed">
+              From midnight AC breakdowns to routine seasonal tune-ups and commercial refrigeration, you get quality work at a reasonable rate.
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Card 1: AC Repair -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">AC Repair</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Fast troubleshooting and honest repairs to restore cool air to your home or business without surprise fees.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Card 2: Preventive Maintenance -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 11l3 3L22 4"></path>
+                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">Preventive Maintenance</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Thorough $85 general maintenance checkups that keep your system running efficiently and catch small issues early.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Card 3: AC Installation & Replacement -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">AC Installation &amp; Replacement</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Neat, meticulous equipment installations with clean wiring and tidy finishes—we service and install Goodman systems and more.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Card 4: Heating -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"></path>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">Heating</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Dependable heating repairs, service, and maintenance so your home stays comfortable on chilly Central Florida nights.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Card 5: Refrigeration -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="12" y1="2" x2="12" y2="22"></line>
+                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                    <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+                    <line x1="19.07" y1="4.93" x2="4.93" y2="19.07"></line>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">Refrigeration</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Experienced refrigeration service backed by over 25 years in the trade to keep your cooling equipment dependable.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+
+            <!-- Card 6: Commercial & Residential Service -->
+            <article class="reveal-card flex flex-col justify-between bg-bg rounded-[8px] border border-bodyText/15 shadow-sm hover:shadow-md transition-shadow overflow-hidden text-center">
+              <div class="p-6 sm:p-7">
+                <div class="w-12 h-12 rounded-[8px] bg-light text-headline flex items-center justify-center mx-auto mb-4" aria-hidden="true">
+                  <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="4" y="2" width="16" height="20" rx="2" ry="2"></rect>
+                    <line x1="9" y1="6" x2="9" y2="6.01"></line>
+                    <line x1="15" y1="6" x2="15" y2="6.01"></line>
+                    <line x1="9" y1="10" x2="9" y2="10.01"></line>
+                    <line x1="15" y1="10" x2="15" y2="10.01"></line>
+                    <line x1="9" y1="14" x2="9" y2="14.01"></line>
+                    <line x1="15" y1="14" x2="15" y2="14.01"></line>
+                  </svg>
+                </div>
+                <h3 class="font-display text-xl font-bold text-headline">Commercial &amp; Residential Service</h3>
+                <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                  Practical, reliable HVAC solutions for both local homeowners and small commercial properties across Central Florida.
+                </p>
+              </div>
+              <a href="tel:+13524325311" class="flex items-center justify-center gap-2 w-full min-h-[48px] px-4 py-3 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm tracking-wider uppercase transition-colors">
+                <span>Call Now</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. Pricing & Transparency (#EEF4FB light alternate background + white cards with #0D0B6E START -> bars) -->
+      <section id="pricing" class="py-16 sm:py-20 bg-light border-y border-bodyText/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mx-auto text-center">
+            <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Straightforward Pricing</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+              Clear, Honest Rates—No Surprises
+            </h2>
+            <p class="mt-3 text-base sm:text-lg font-light text-bodyText/80 leading-relaxed">
+              We believe you should know what to expect before anyone pulls into your driveway.
+            </p>
+          </div>
+
+          <!-- Two Pricing Cards -->
+          <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
+            <!-- Card A: Preventive Maintenance -->
+            <div class="reveal-card bg-bg rounded-[8px] border border-bodyText/15 shadow-sm overflow-hidden flex flex-col justify-between text-center">
+              <div class="p-7 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-headline">Preventive Maintenance</h3>
+                <div class="mt-4 flex items-baseline justify-center gap-2">
+                  <span class="font-display text-4xl sm:text-5xl font-bold text-navy tabular-nums">$85</span>
+                  <span class="text-sm font-light text-bodyText/70">per visit</span>
+                </div>
+                <p class="mt-4 font-light text-bodyText/85 leading-relaxed">
+                  Complete general maintenance inspection and service to keep your AC and heating system running smoothly through Central Florida&rsquo;s toughest heat.
+                </p>
+              </div>
+              <a
+                href="tel:+13524325311"
+                class="flex items-center justify-center gap-2 w-full min-h-[52px] px-6 py-3.5 bg-navy hover:bg-navy-hover text-white font-display font-bold text-sm sm:text-base tracking-wider uppercase transition-colors"
+              >
+                <span>START &middot; Schedule (352) 432-5311</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+
+            <!-- Card B: Service Call -->
+            <div class="reveal-card bg-bg rounded-[8px] border-2 border-cta shadow-sm overflow-hidden flex flex-col justify-between text-center">
+              <div class="p-7 sm:p-8">
+                <h3 class="font-display text-2xl font-bold text-headline">Service Call</h3>
+                <div class="mt-4 flex items-baseline justify-center gap-2">
+                  <span class="font-display text-4xl sm:text-5xl font-bold text-navy tabular-nums">$70</span>
+                  <span class="text-sm font-light text-bodyText/70">trip charge anywhere in Central Florida</span>
+                </div>
+                <p class="mt-4 font-light text-bodyText/85 leading-relaxed">
+                  Covers the trip charge to your home anywhere in Central Florida. A separate <strong class="font-medium text-bodyText">$85 diagnosis fee</strong> applies, plus whatever is needed to repair the system.
+                </p>
+              </div>
+              <a
+                href="tel:+13524325311"
+                class="flex items-center justify-center gap-2 w-full min-h-[52px] px-6 py-3.5 bg-cta hover:bg-cta-hover text-white font-display font-bold text-sm sm:text-base tracking-wider uppercase transition-colors"
+              >
+                <span>START &middot; Book Call (352) 432-5311</span>
+                <span aria-hidden="true">&rarr;</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Highlighted No Overtime Banner -->
+          <div class="reveal-card mt-8 rounded-[8px] arctic-gradient text-white p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6 shadow-md">
+            <div>
+              <h3 class="font-display text-xl sm:text-2xl font-bold text-white">No overtime rates, ever.</h3>
+              <p class="mt-1.5 text-white/90 font-light text-base leading-relaxed">
+                Call at 9am or 9pm—evenings, weekends, and holidays—and the service call fee is the exact same.
+              </p>
+            </div>
+            <a
+              href="tel:+13524325311"
+              class="inline-flex items-center justify-center gap-2 min-h-[52px] px-6 py-3 rounded-[4px] bg-navy hover:bg-navy-hover text-white font-display font-bold text-base whitespace-nowrap shrink-0 transition-colors"
+            >
+              <span>Call (352) 432-5311</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <!-- Short Honest Paragraph on Preventive Maintenance -->
+          <div class="mt-8 bg-bg rounded-[8px] p-6 sm:p-7 border border-bodyText/15">
+            <h3 class="font-display text-lg font-bold text-headline">Why preventive maintenance saves you stress</h3>
+            <p class="mt-2 font-light text-bodyText/85 leading-relaxed">
+              In Central Florida, air conditioners run hard for most of the year. Skipping routine maintenance lets dust, wear, and loose connections build up quietly until the hottest weekend of the season. An $85 checkup catches small problems early so you can avoid surprise breakdowns and expensive emergency repairs later.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. Why Choose Us (#FFFFFF) -->
+      <section class="py-16 sm:py-20 bg-bg">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-5">
+              <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Why Homeowners Trust Us</p>
+              <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+                You&rsquo;re Not Just Hiring a Company, You&rsquo;re Hiring Our Family
+              </h2>
+              <p class="mt-4 text-base sm:text-lg font-light text-bodyText/80 leading-relaxed">
+                We treat your home and your budget with respect—showing up when we say we will and taking the time to do clean, lasting work.
+              </p>
+
+              <div class="mt-7 rounded-[8px] overflow-hidden border border-bodyText/15 shadow-sm ice-fallback aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80"
+                  alt="Cool, bright Central Florida living room with comfortable indoor airflow"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null; this.style.opacity='0';"
+                />
+              </div>
+            </div>
+
+            <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div class="reveal-card bg-light rounded-[8px] p-6 border border-bodyText/10">
+                <h3 class="font-display text-lg font-bold text-headline">Family-Run Accountability</h3>
+                <p class="mt-2 text-sm sm:text-base font-light text-bodyText/85 leading-relaxed">
+                  You&rsquo;re not just hiring a company, you&rsquo;re hiring our family. You work directly with an owner who stands behind every repair.
+                </p>
+              </div>
+
+              <div class="reveal-card bg-light rounded-[8px] p-6 border border-bodyText/10">
+                <h3 class="font-display text-lg font-bold text-headline">Working in HVAC Since 1998</h3>
+                <p class="mt-2 text-sm sm:text-base font-light text-bodyText/85 leading-relaxed">
+                  More than 25 years of hands-on experience in residential and commercial air conditioning combined with refrigeration.
+                </p>
+              </div>
+
+              <div class="reveal-card bg-light rounded-[8px] p-6 border border-bodyText/10">
+                <h3 class="font-display text-lg font-bold text-headline">Open 24/7, Same Price Day or Night</h3>
+                <p class="mt-2 text-sm sm:text-base font-light text-bodyText/85 leading-relaxed">
+                  Available 24 hours a day, 7 days a week, 365 days a year—with no overtime rates, ever.
+                </p>
+              </div>
+
+              <div class="reveal-card bg-light rounded-[8px] p-6 border border-bodyText/10">
+                <h3 class="font-display text-lg font-bold text-headline">Clean, Meticulous Workmanship</h3>
+                <p class="mt-2 text-sm sm:text-base font-light text-bodyText/85 leading-relaxed">
+                  Organized wiring, neat panels, and careful installation appearances—never messy shortcuts left behind.
+                </p>
+              </div>
+
+              <div class="reveal-card bg-light rounded-[8px] p-6 border border-bodyText/10 sm:col-span-2">
+                <h3 class="font-display text-lg font-bold text-headline">Clear Explanations Before Work Begins</h3>
+                <p class="mt-2 text-sm sm:text-base font-light text-bodyText/85 leading-relaxed">
+                  Alex takes the time to walk you through what went wrong, explain your repair options in plain English, and help you make an informed decision without pressure.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. Reviews Section (Key section on #3A66E8 -> #2D14C8 vertical gradient with crisp white review cards) -->
+      <section id="reviews" class="py-16 sm:py-20 arctic-gradient text-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mx-auto text-center">
+            <p class="font-display text-sm font-semibold text-white/90 tracking-wide uppercase">Client Feedback</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-white text-balance">
+              What our clients are saying
+            </h2>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Review 1 -->
+            <blockquote class="reveal-card flex flex-col justify-between bg-bg text-bodyText rounded-[8px] shadow-md overflow-hidden">
+              <div class="p-6 sm:p-7">
+                <svg class="w-8 h-8 text-headline/25 mb-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path>
+                </svg>
+                <p class="text-bodyText leading-relaxed text-base font-light">
+                  &ldquo;Amazing experience and great company. Alex came out at 10pm after trying to help us troubleshoot over the phone. Great guy and extremely happy with his services. Highly recommended!&rdquo;
+                </p>
+              </div>
+              <footer class="px-6 py-3.5 bg-navy text-white font-display text-sm font-semibold">
+                &ndash; K. Langton
+              </footer>
+            </blockquote>
+
+            <!-- Review 2 -->
+            <blockquote class="reveal-card flex flex-col justify-between bg-bg text-bodyText rounded-[8px] shadow-md overflow-hidden">
+              <div class="p-6 sm:p-7">
+                <svg class="w-8 h-8 text-headline/25 mb-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path>
+                </svg>
+                <p class="text-bodyText leading-relaxed text-base font-light">
+                  &ldquo;Alex the owner responded right away and was able to diagnose and fix what another company had screwed up. He is very meticulous about organizing all wires and install appearances where the other company just left spaghetti behind the panel. I felt like he cared about us as clients and did not leave until everything was resolved.&rdquo;
+                </p>
+              </div>
+              <footer class="px-6 py-3.5 bg-navy text-white font-display text-sm font-semibold">
+                &ndash; A. Ra
+              </footer>
+            </blockquote>
+
+            <!-- Review 3 -->
+            <blockquote class="reveal-card flex flex-col justify-between bg-bg text-bodyText rounded-[8px] shadow-md overflow-hidden">
+              <div class="p-6 sm:p-7">
+                <svg class="w-8 h-8 text-headline/25 mb-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"></path>
+                </svg>
+                <p class="text-bodyText leading-relaxed text-base font-light">
+                  &ldquo;I cannot say enough great things about this company. I contacted them on a Saturday night and they were out on Sunday morning. Diagnosed the problem and fixed in less than an hour! Very reasonably priced, very friendly and informative. I&rsquo;m one who is always seeking knowledge and Alex talked me through everything. If you&rsquo;re looking for someone you can trust and won&rsquo;t take advantage of you, look no further! Great guy and someone I would recommend to anyone and everyone! Thank you!!&rdquo;
+                </p>
+              </div>
+              <footer class="px-6 py-3.5 bg-navy text-white font-display text-sm font-semibold">
+                &ndash; B. Burke
+              </footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. About Alex "The Ice Man" (#EEF4FB light alternate background) -->
+      <section id="about" class="py-16 sm:py-20 bg-light">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+            <div class="lg:col-span-6 order-2 lg:order-1">
+              <div class="rounded-[8px] overflow-hidden border border-bodyText/15 shadow-md ice-fallback aspect-[4/3]">
+                <img
+                  src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=800&q=80"
+                  alt="HVAC technician inspecting wiring and climate equipment carefully"
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  class="w-full h-full object-cover"
+                  onerror="this.onerror=null; this.style.opacity='0';"
+                />
+              </div>
+            </div>
+
+            <div class="lg:col-span-6 order-1 lg:order-2">
+              <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Meet the Owner</p>
+              <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+                About Alex &ldquo;The Ice Man&rdquo;
+              </h2>
+              <div class="mt-5 space-y-4 text-base sm:text-lg font-light text-bodyText/85 leading-relaxed">
+                <p>
+                  Alex has worked in air conditioning since 1998, bringing more than 25 years of hands-on experience across commercial and residential air conditioning and refrigeration. Around Central Florida, clients know him simply as &ldquo;the Ice Man&rdquo;&mdash;because things get cooler from the minute he shows up.
+                </p>
+                <p>
+                  Based right here in Minneola, Arctic Cooling &amp; Refrigeration LLC is a licensed and insured family-run contractor (#CAC1817752) built on a simple promise: quality work at a reasonable rate. Whether we are repairing a system late at night or servicing and installing Goodman equipment, you&rsquo;re not just hiring a company, you&rsquo;re hiring our family.
+                </p>
+              </div>
+              <div class="mt-7 flex flex-wrap items-center gap-4">
+                <a
+                  href="tel:+13524325311"
+                  class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-[4px] bg-cta hover:bg-cta-hover text-white font-display font-bold text-base transition-colors"
+                >
+                  Talk to Alex &middot; (352) 432-5311
+                </a>
+                <a
+                  href="#contact"
+                  class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-[4px] bg-navy hover:bg-navy-hover text-white font-display font-semibold text-base transition-colors"
+                >
+                  Send a Message
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 10. How It Works (3 Steps on #FFFFFF) -->
+      <section class="py-16 sm:py-20 bg-bg border-y border-bodyText/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="text-center max-w-2xl mx-auto">
+            <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Simple Process</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+              How Getting Your AC Fixed Works
+            </h2>
+          </div>
+
+          <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+            <div class="reveal-card bg-light rounded-[8px] p-7 border border-bodyText/10 text-center">
+              <div class="w-11 h-11 rounded-[4px] bg-navy text-white font-display font-bold text-lg flex items-center justify-center mx-auto tabular-nums">
+                1
+              </div>
+              <h3 class="mt-5 font-display text-xl font-bold text-headline">Call or request service</h3>
+              <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                Call (352) 432-5311 any time day or night, or send your details through our quick callback form below.
+              </p>
+            </div>
+
+            <div class="reveal-card bg-light rounded-[8px] p-7 border border-bodyText/10 text-center">
+              <div class="w-11 h-11 rounded-[4px] bg-cta text-white font-display font-bold text-lg flex items-center justify-center mx-auto tabular-nums">
+                2
+              </div>
+              <h3 class="mt-5 font-display text-xl font-bold text-headline">Alex diagnoses and explains your options</h3>
+              <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                We inspect the unit, pinpoint the root problem, and walk you through clear repair options before doing any work.
+              </p>
+            </div>
+
+            <div class="reveal-card bg-light rounded-[8px] p-7 border border-bodyText/10 text-center">
+              <div class="w-11 h-11 rounded-[4px] bg-navy text-white font-display font-bold text-lg flex items-center justify-center mx-auto tabular-nums">
+                3
+              </div>
+              <h3 class="mt-5 font-display text-xl font-bold text-headline">Repair done right and you stay cool</h3>
+              <p class="mt-2.5 font-light text-bodyText/80 leading-relaxed">
+                Your system is repaired cleanly and carefully, and we don&rsquo;t leave until everything is resolved and cooling properly.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. FAQ Section (#EEF4FB light alternate background) -->
+      <section id="faq" class="py-16 sm:py-20 bg-light">
+        <div class="max-w-3xl mx-auto px-4 sm:px-6">
+          <div class="text-center">
+            <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Common Questions</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+              Frequently Asked Questions
+            </h2>
+          </div>
+
+          <div class="mt-10 space-y-3.5">
+            <!-- FAQ 1 -->
+            <details class="group bg-bg rounded-[8px] border border-bodyText/15 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none min-h-[56px] px-6 py-4 font-display font-bold text-headline text-base sm:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cta rounded-[8px]">
+                <span>What are your hours of operation?</span>
+                <svg class="faq-chevron w-5 h-5 text-cta shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 font-light text-bodyText/85 leading-relaxed">
+                We are open 24 hours a day, 7 days a week, 365 days a year. Whether your AC stops cooling at midday or late at night, you can call (352) 432-5311 anytime.
+              </div>
+            </details>
+
+            <!-- FAQ 2 -->
+            <details class="group bg-bg rounded-[8px] border border-bodyText/15 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none min-h-[56px] px-6 py-4 font-display font-bold text-headline text-base sm:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cta rounded-[8px]">
+                <span>Do you charge overtime rates for nights, weekends, or holidays?</span>
+                <svg class="faq-chevron w-5 h-5 text-cta shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 font-light text-bodyText/85 leading-relaxed">
+                No overtime rates, ever. Whether you call at 9am or 9pm, the service call fee stays the exact same.
+              </div>
+            </details>
+
+            <!-- FAQ 3 -->
+            <details class="group bg-bg rounded-[8px] border border-bodyText/15 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none min-h-[56px] px-6 py-4 font-display font-bold text-headline text-base sm:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cta rounded-[8px]">
+                <span>What does the $70 Service Call include?</span>
+                <svg class="faq-chevron w-5 h-5 text-cta shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 font-light text-bodyText/85 leading-relaxed">
+                The $70 Service Call covers the trip charge to your home anywhere in Central Florida. A separate $85 diagnosis fee applies, plus whatever parts or labor are needed to repair the system.
+              </div>
+            </details>
+
+            <!-- FAQ 4 -->
+            <details class="group bg-bg rounded-[8px] border border-bodyText/15 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none min-h-[56px] px-6 py-4 font-display font-bold text-headline text-base sm:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cta rounded-[8px]">
+                <span>Where do you provide service and what systems do you work on?</span>
+                <svg class="faq-chevron w-5 h-5 text-cta shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 font-light text-bodyText/85 leading-relaxed">
+                We are located in Minneola and serve Central Florida for both residential and commercial air conditioning, heating, and refrigeration—including servicing and installing Goodman systems.
+              </div>
+            </details>
+
+            <!-- FAQ 5 -->
+            <details class="group bg-bg rounded-[8px] border border-bodyText/15 shadow-sm">
+              <summary class="flex items-center justify-between gap-4 cursor-pointer list-none min-h-[56px] px-6 py-4 font-display font-bold text-headline text-base sm:text-lg focus:outline-none focus-visible:ring-2 focus-visible:ring-cta rounded-[8px]">
+                <span>How much is Preventive Maintenance and why is it helpful?</span>
+                <svg class="faq-chevron w-5 h-5 text-cta shrink-0 transition-transform duration-200" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </summary>
+              <div class="px-6 pb-5 font-light text-bodyText/85 leading-relaxed">
+                Preventive Maintenance is $85. Regular checkups help spot worn components early, keep your cooling and heating systems running reliably, and reduce the chance of an unexpected breakdown during hot Florida weather.
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. Contact / Request Service (#FFFFFF) -->
+      <section id="contact" class="py-16 sm:py-20 bg-bg border-t border-bodyText/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+          <div class="max-w-2xl mx-auto text-center">
+            <p class="font-display text-sm font-semibold text-cta tracking-wide uppercase">Get Help Fast</p>
+            <h2 class="mt-2 font-display text-3xl sm:text-4xl font-bold tracking-tight text-headline text-balance">
+              Call Now or Request Service
+            </h2>
+            <p class="mt-3 text-base sm:text-lg font-light text-bodyText/80 leading-relaxed">
+              Need immediate help? Calling is always the fastest way to reach Alex 24/7. You can also send a service request below.
+            </p>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+            <!-- Form Column -->
+            <div class="lg:col-span-7 bg-light rounded-[8px] p-6 sm:p-8 border border-bodyText/15 shadow-sm">
+              <!--
+                DEVELOPER NOTE:
+                This static form currently opens a prefilled mailto: email to iceman@arcticacr.com via JavaScript.
+                To connect a hosted form backend later:
+                1. Formspree: Replace the <form> tag with action="https://formspree.io/f/YOUR_FORM_ID" method="POST" and remove the JS mailto submit handler.
+                2. Jotform: Embed your Jotform form or set the form action to your Jotform submission endpoint (existing Jotform URL: https://form.jotform.com/232574631235151).
+              -->
+              <form id="service-request-form" class="space-y-5" novalidate>
+                <div>
+                  <label for="customer-name" class="block font-display text-sm font-semibold text-headline mb-1.5">
+                    Your Name <span class="text-cta" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    id="customer-name"
+                    name="name"
+                    type="text"
+                    required
+                    autocomplete="name"
+                    placeholder="Jane Smith"
+                    class="w-full min-h-[48px] px-4 py-3 rounded-[4px] bg-bg border border-bodyText/25 text-bodyText placeholder:text-bodyText/45 focus:outline-none focus:border-cta focus:ring-2 focus:ring-cta/30"
+                  />
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                  <div>
+                    <label for="customer-phone" class="block font-display text-sm font-semibold text-headline mb-1.5">
+                      Phone Number <span class="text-cta" aria-hidden="true">*</span>
+                    </label>
+                    <input
+                      id="customer-phone"
+                      name="phone"
+                      type="tel"
+                      required
+                      autocomplete="tel"
+                      placeholder="(352) 555-0199"
+                      class="w-full min-h-[48px] px-4 py-3 rounded-[4px] bg-bg border border-bodyText/25 text-bodyText placeholder:text-bodyText/45 focus:outline-none focus:border-cta focus:ring-2 focus:ring-cta/30"
+                    />
+                  </div>
+
+                  <div>
+                    <label for="customer-email" class="block font-display text-sm font-semibold text-headline mb-1.5">
+                      Email Address
+                    </label>
+                    <input
+                      id="customer-email"
+                      name="email"
+                      type="email"
+                      autocomplete="email"
+                      placeholder="you@example.com"
+                      class="w-full min-h-[48px] px-4 py-3 rounded-[4px] bg-bg border border-bodyText/25 text-bodyText placeholder:text-bodyText/45 focus:outline-none focus:border-cta focus:ring-2 focus:ring-cta/30"
+                    />
+                  </div>
+                </div>
+
+                <div>
+                  <label for="customer-message" class="block font-display text-sm font-semibold text-headline mb-1.5">
+                    How can we help? <span class="text-cta" aria-hidden="true">*</span>
+                  </label>
+                  <textarea
+                    id="customer-message"
+                    name="message"
+                    rows="4"
+                    required
+                    placeholder="Tell us what your AC, heating, or refrigeration unit is doing (or request $85 preventive maintenance)."
+                    class="w-full px-4 py-3 rounded-[4px] bg-bg border border-bodyText/25 text-bodyText placeholder:text-bodyText/45 focus:outline-none focus:border-cta focus:ring-2 focus:ring-cta/30"
+                  ></textarea>
+                </div>
+
+                <div id="form-feedback" class="hidden rounded-[4px] p-4 text-sm font-medium" role="status" aria-live="polite"></div>
+
+                <button
+                  type="submit"
+                  class="w-full sm:w-auto inline-flex items-center justify-center gap-2 min-h-[52px] px-8 py-3.5 rounded-[4px] bg-navy hover:bg-navy-hover text-white font-display font-bold text-base tracking-wider uppercase shadow-sm transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-cta"
+                >
+                  <span>START &middot; Send Service Request</span>
+                  <span aria-hidden="true">&rarr;</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Direct Contact Details Column (#3A66E8 -> #2D14C8 vertical gradient card) -->
+            <div class="lg:col-span-5 flex flex-col justify-between arctic-gradient text-white rounded-[8px] p-6 sm:p-8 shadow-md">
+              <div class="space-y-6">
+                <div>
+                  <h3 class="font-display text-2xl font-bold text-white">Direct Contact</h3>
+                  <p class="mt-1 text-sm font-light text-white/90">
+                    Licensed &amp; Insured &middot; Florida License #CAC1817752
+                  </p>
+                </div>
+
+                <div class="space-y-4 text-base">
+                  <div>
+                    <p class="font-display text-xs font-semibold text-white/85 uppercase tracking-wider">Phone (24/7)</p>
+                    <a
+                      href="tel:+13524325311"
+                      class="mt-1 inline-flex items-center min-h-[48px] font-display text-xl font-bold text-white hover:underline transition-colors"
+                    >
+                      (352) 432-5311
+                    </a>
+                  </div>
+
+                  <div>
+                    <p class="font-display text-xs font-semibold text-white/85 uppercase tracking-wider">Email</p>
+                    <a
+                      href="mailto:iceman@arcticacr.com"
+                      class="mt-1 inline-flex items-center min-h-[48px] text-base font-medium text-white hover:underline transition-colors break-all"
+                    >
+                      iceman@arcticacr.com
+                    </a>
+                  </div>
+
+                  <div>
+                    <p class="font-display text-xs font-semibold text-white/85 uppercase tracking-wider">Address</p>
+                    <p class="mt-1 font-light text-white/95">
+                      820 Willow Oak Loop<br />
+                      Minneola, Florida 34715
+                    </p>
+                  </div>
+
+                  <div>
+                    <p class="font-display text-xs font-semibold text-white/85 uppercase tracking-wider">Hours</p>
+                    <p class="mt-1 font-light text-white/95">
+                      Open 24 hours a day, 7 days a week, 365 days a year
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mt-8 pt-6 border-t border-white/20 space-y-3">
+                <a
+                  href="https://form.jotform.com/232574631235151"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between min-h-[48px] px-4 py-3 rounded-[4px] bg-navy hover:bg-navy-hover text-white font-display font-semibold text-sm transition-colors"
+                >
+                  <span>Use Our Online Request Form (Jotform)</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+
+                <a
+                  href="https://www.facebook.com/ArcticCoolingLLC/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex items-center justify-between min-h-[48px] px-4 py-3 rounded-[4px] bg-white/15 hover:bg-white/25 text-white font-display font-semibold text-sm transition-colors"
+                >
+                  <span>Visit Us on Facebook</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 13. Footer (#0D0B6E deep navy) -->
+    <footer class="bg-navy text-white/90 py-12 border-t border-white/15">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/15">
+          <div>
+            <p class="font-display text-lg font-bold text-white">Arctic Cooling &amp; Refrigeration LLC</p>
+            <p class="mt-2 text-sm font-light text-white/80 leading-relaxed">
+              820 Willow Oak Loop<br />
+              Minneola, Florida 34715
+            </p>
+          </div>
+
+          <div class="space-y-2 text-sm">
+            <p class="font-display font-semibold text-white">Contact</p>
+            <p>
+              <a href="tel:+13524325311" class="inline-flex items-center min-h-[40px] hover:underline transition-colors">
+                (352) 432-5311
+              </a>
+            </p>
+            <p>
+              <a href="mailto:iceman@arcticacr.com" class="inline-flex items-center min-h-[40px] hover:underline transition-colors">
+                iceman@arcticacr.com
+              </a>
+            </p>
+            <p>
+              <a
+                href="https://www.facebook.com/ArcticCoolingLLC/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center min-h-[40px] hover:underline transition-colors"
+              >
+                Facebook &nearr;
+              </a>
+            </p>
+          </div>
+
+          <div class="space-y-2 text-sm font-light text-white/85">
+            <p class="font-display font-semibold text-white">Credentials &amp; Hours</p>
+            <p>Florida License #CAC1817752</p>
+            <p>Licensed &amp; Insured</p>
+            <p>Open 24/7/365 &middot; Serving Central Florida</p>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs font-light text-white/75">
+          <p>&copy; <span id="current-year">2026</span> Arctic Cooling &amp; Refrigeration LLC. All rights reserved.</p>
+          <p>Quality work at a reasonable rate.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- 2. Mobile-Only Sticky Bottom Action Bar (Call Now in #1470B0, Request Service in #0D0B6E) -->
+    <div
+      class="md:hidden fixed bottom-0 inset-x-0 z-50 bg-bg/95 backdrop-blur-md border-t border-bodyText/15 px-3 py-2.5 shadow-[0_-4px_20px_rgba(13,11,110,0.14)]"
+      role="region"
+      aria-label="Quick actions"
+    >
+      <div class="grid grid-cols-2 gap-2.5 max-w-md mx-auto">
+        <a
+          href="tel:+13524325311"
+          class="flex items-center justify-center gap-2 min-h-[48px] px-3 py-2.5 rounded-[4px] bg-cta active:bg-cta-hover text-white font-display font-bold text-sm shadow-sm"
+        >
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+          <span>Call Now</span>
+        </a>
+        <a
+          href="#contact"
+          class="flex items-center justify-center min-h-[48px] px-3 py-2.5 rounded-[4px] bg-navy active:bg-navy-hover text-white font-display font-bold text-sm"
+        >
+          <span>Request Service</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- JavaScript: Mobile Menu, Active Nav Underline, Scroll Reveal, Current Year, Mailto Form Handler -->
+    <script>
+      (function () {
+        // 1. Dynamic footer year
+        var yearEl = document.getElementById('current-year');
+        if (yearEl) {
+          yearEl.textContent = String(new Date().getFullYear());
+        }
+
+        // 2. Mobile hamburger menu toggle
+        var menuToggle = document.getElementById('mobile-menu-toggle');
+        var mobileMenu = document.getElementById('mobile-menu');
+        var iconOpen = document.getElementById('menu-icon-open');
+        var iconClose = document.getElementById('menu-icon-close');
+        var mobileLinks = document.querySelectorAll('.mobile-nav-link');
+
+        function setMenuState(isOpen) {
+          if (!mobileMenu || !menuToggle) return;
+          mobileMenu.classList.toggle('hidden', !isOpen);
+          menuToggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          menuToggle.setAttribute('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+          if (iconOpen && iconClose) {
+            iconOpen.classList.toggle('hidden', isOpen);
+            iconClose.classList.toggle('hidden', !isOpen);
+          }
+        }
+
+        if (menuToggle && mobileMenu) {
+          menuToggle.addEventListener('click', function () {
+            var currentlyHidden = mobileMenu.classList.contains('hidden');
+            setMenuState(currentlyHidden);
+          });
+
+          mobileLinks.forEach(function (link) {
+            link.addEventListener('click', function () {
+              setMenuState(false);
+            });
+          });
+
+          document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape' && !mobileMenu.classList.contains('hidden')) {
+              setMenuState(false);
+              menuToggle.focus();
+            }
+          });
+        }
+
+        // 3. Active white underline on desktop navigation links
+        var navLinks = document.querySelectorAll('.nav-link');
+        function setActiveNav(targetId) {
+          navLinks.forEach(function (link) {
+            var isMatch = link.getAttribute('data-nav') === targetId;
+            link.classList.toggle('underline', isMatch);
+            link.classList.toggle('decoration-white', isMatch);
+            link.classList.toggle('decoration-transparent', !isMatch);
+          });
+        }
+        navLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            var id = link.getAttribute('data-nav');
+            if (id) setActiveNav(id);
+          });
+        });
+
+        // 4. Gentle fade-in on scroll (visible by default if IntersectionObserver is unavailable)
+        var cards = document.querySelectorAll('.reveal-card');
+        if ('IntersectionObserver' in window && cards.length > 0 && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          cards.forEach(function (card) {
+            var rect = card.getBoundingClientRect();
+            if (rect.top > window.innerHeight * 0.95) {
+              card.classList.add('reveal-ready');
+            }
+          });
+
+          var observer = new IntersectionObserver(
+            function (entries, obs) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  obs.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -30px 0px' }
+          );
+
+          cards.forEach(function (card) {
+            if (card.classList.contains('reveal-ready')) {
+              observer.observe(card);
+            }
+          });
+        }
+
+        // 5. Service request form -> mailto composer
+        var form = document.getElementById('service-request-form');
+        var feedback = document.getElementById('form-feedback');
+
+        if (form && feedback) {
+          form.addEventListener('submit', function (event) {
+            event.preventDefault();
+
+            var nameInput = document.getElementById('customer-name');
+            var phoneInput = document.getElementById('customer-phone');
+            var emailInput = document.getElementById('customer-email');
+            var messageInput = document.getElementById('customer-message');
+
+            var nameVal = nameInput ? nameInput.value.trim() : '';
+            var phoneVal = phoneInput ? phoneInput.value.trim() : '';
+            var emailVal = emailInput ? emailInput.value.trim() : '';
+            var messageVal = messageInput ? messageInput.value.trim() : '';
+
+            if (!nameVal || !phoneVal || !messageVal) {
+              feedback.className = 'rounded-[4px] p-4 text-sm font-medium bg-amber-50 border border-amber-300 text-bodyText';
+              feedback.textContent = 'Please fill in your name, phone number, and a brief note so Alex can follow up with you.';
+              feedback.classList.remove('hidden');
+              return;
+            }
+
+            var subject = encodeURIComponent('HVAC Service Request from ' + nameVal);
+            var bodyLines = [
+              'Name: ' + nameVal,
+              'Phone: ' + phoneVal,
+              'Email: ' + (emailVal || 'Not provided'),
+              '',
+              'Details:',
+              messageVal
+            ];
+            var body = encodeURIComponent(bodyLines.join('\n'));
+            var mailtoUrl = 'mailto:iceman@arcticacr.com?subject=' + subject + '&body=' + body;
+
+            feedback.className = 'rounded-[4px] p-4 text-sm font-medium bg-bg border border-cta text-bodyText';
+            feedback.innerHTML =
+              'Opening your email app to send your request to <strong>iceman@arcticacr.com</strong>. ' +
+              'Need immediate help? Call <a href="tel:+13524325311" class="underline font-bold text-headline">(352) 432-5311</a> now.';
+            feedback.classList.remove('hidden');
+
+            window.location.href = mailtoUrl;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
